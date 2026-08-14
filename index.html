@@ -150,9 +150,48 @@ max-height: 100%;
 			
 	const AlfamidiIcons = new AlfamidiIcon({iconUrl: 'icon/alfamidi.png'});	
 
+<!-- ICON Dermaga PS. CV / PT. Shinta Bintang Sakti Kalimantan
+	const DermagaIcon = L.Icon.extend({
+		options: {
+			shadowUrl: 'icon/Dermaga.png',
+			iconSize:     [35, 35],
+			shadowSize:   [0, 0],
 
+			shadowAnchor: [4, 62],
+			popupAnchor:  [-1, -1]
+		}
+			});
+			
+	const DermagaIcons = new DermagaIcon({iconUrl: 'icon/Dermaga.png'});	
+	
+<!-- ICON Indogrosir samarinda
+	const IndogrosirsamarindaIcon = L.Icon.extend({
+		options: {
+			shadowUrl: 'icon/Indogrosirsamarinda.png',
+			iconSize:     [35, 35],
+			shadowSize:   [0, 0],
 
+			shadowAnchor: [4, 62],
+			popupAnchor:  [-1, -1]
+		}
+			});
+			
+	const IndogrosirsamarindaIcons = new IndogrosirsamarindaIcon({iconUrl: 'icon/Indogrosirsamarinda.png'});
+	
+	
+<!-- ICON Indomarco
+	const IndomarcoIcon = L.Icon.extend({
+		options: {
+			shadowUrl: 'icon/Indomarco.png',
+			iconSize:     [35, 35],
+			shadowSize:   [0, 0],
 
+			shadowAnchor: [4, 62],
+			popupAnchor:  [-1, -1]
+		}
+			});
+			
+	const IndomarcoIcons = new IndomarcoIcon({iconUrl: 'icon/Indomarco.png'});	
 
 
 <!-- PASAR
@@ -431,7 +470,20 @@ const AlfamidiYosSudarsoII = L.marker([0.5111930223924571, 117.53651680496687], 
 const AlfamidiWanasari = L.marker([1.0926183843749482, 116.89798654562681], {icon: AlfamidiIcons})
 .bindPopup('<b>Alfamidi Wanasari (SG1S)</b><br/>Marga Mulia, Kombeng, Kabupaten Kutai Timur, Kalimantan Timur 75655<br><br> <img src="./supermarket/AlfamidiWanasari.png" style="width:200px"> ');
 
-const modern = L.layerGroup([IndomaretAWSSangatta, IndomaretMargoSantosoII, IndomaretMargo, IndomaretYosSudarsoII, IndomaretInpres, IndomaretKaryaEtam, IndomaretAPTPranoto22, IndomartSimpang3Bengalon, IndomaretMiauBaru122, IndomaretSP3Wahau, IndomaretPorosKombeng, IndomaretAsmawieSy, IndomaretWahau, IndomaretAhmadYani, IndomaretMulawarman, IndomaretYosSudarsoI, IndomaretYosSudarsoITUWR, IndomaretDiponegoro, IndomaretIAMuis, IndomaretAPTPranoto, IndomaretYosSudarso2, IndomaretFreshYosSudarsoIII, IndomaretYosSudarsoIV, IndomaretMunthe, IndomaretYosSudarsoIVT53S, IndomaretFreshKabo, IndomartSangkima, IndomaretCiptaGraha, IndomaretBukitMakmurKaliorang, IndomaretSimpang4Kaliorang, IndomaretJuandaSP3Kaubun, IndomaretJuanda1Kaubun, IndomaretAptPranoto58, IndomaretPorosBontangSangattaKM2, IndomaretKabo, IndomaretSwargaBara, IndomaretMulawarmanSepaso, AlfamidiWahauBaru, AlfamidiBengalon, AlfamidiDiponegoro, AlfamidiYosSudarso3Sangata, AlfamidiSangattaUtara, AlfamidiYosSudarso4Sangatta, AlfamidiSwargaBara, AlfamidiDayung, AlfamidiYosSudarsoII, AlfamidiWanasari, IndomaretPorosSangattaWahau, IndomaretPahlawanKombeng, IndomaretManunggalJaya, ]);
+const Dermaga = L.marker([-0.5205946,117.1089256], {icon: DermagaIcons})
+.bindPopup('<b>Dermaga PS. CV / PT. Shinta Bintang Sakti Kalimantan</b><br/>Jl. Ir. Sutami Blk. L No.8, Karang Asam Ulu, Kec. Sungai Kunjang, Kota Samarinda, Kalimantan Timur 75126<br>(0541) 274802<br><br> <img src="./supermarket/CVdermaga.jpeg" style="width:200px"> ');
+
+const IndogrosirSamarinda = L.marker([-0.4508984,117.1489732], {icon: IndogrosirsamarindaIcons})
+.bindPopup('<b>Indogrosir Samarinda</b><br/>Jl. Kyai H. Wahab Syahranie, Sempaja Sel., Kec. Samarinda Utara, Kota Samarinda, Kalimantan Timur 75124<br><br> <img src="./supermarket/IndogrosirSamarinda.jpeg" style="width:200px"> ');
+
+const IndomarcoAdiPrima = L.marker([-0.5202371,117.1085329], {icon: IndomarcoIcons})
+.bindPopup('<b>PT. Indomarco Adi Prima</b><br/>Komplek Pergudangan Blok L-1/L-2, JL. Ir. Sutami, Samarinda, 75126, Karang Asam Ulu, Sungai Kunjang, Kota Samarinda, Kalimantan Timur 75243<br><br> <img src="./supermarket/IndomarcoAdiPrima.jpeg" style="width:200px"> ');
+
+
+
+
+
+const modern = L.layerGroup([IndomaretAWSSangatta, IndomaretMargoSantosoII, IndomaretMargo, IndomaretYosSudarsoII, IndomaretInpres, IndomaretKaryaEtam, IndomaretAPTPranoto22, IndomartSimpang3Bengalon, IndomaretMiauBaru122, IndomaretSP3Wahau, IndomaretPorosKombeng, IndomaretAsmawieSy, IndomaretWahau, IndomaretAhmadYani, IndomaretMulawarman, IndomaretYosSudarsoI, IndomaretYosSudarsoITUWR, IndomaretDiponegoro, IndomaretIAMuis, IndomaretAPTPranoto, IndomaretYosSudarso2, IndomaretFreshYosSudarsoIII, IndomaretYosSudarsoIV, IndomaretMunthe, IndomaretYosSudarsoIVT53S, IndomaretFreshKabo, IndomartSangkima, IndomaretCiptaGraha, IndomaretBukitMakmurKaliorang, IndomaretSimpang4Kaliorang, IndomaretJuandaSP3Kaubun, IndomaretJuanda1Kaubun, IndomaretAptPranoto58, IndomaretPorosBontangSangattaKM2, IndomaretKabo, IndomaretSwargaBara, IndomaretMulawarmanSepaso, AlfamidiWahauBaru, AlfamidiBengalon, AlfamidiDiponegoro, AlfamidiYosSudarso3Sangata, AlfamidiSangattaUtara, AlfamidiYosSudarso4Sangatta, AlfamidiSwargaBara, AlfamidiDayung, AlfamidiYosSudarsoII, AlfamidiWanasari, IndomaretPorosSangattaWahau, IndomaretPahlawanKombeng, IndomaretManunggalJaya, Dermaga, IndogrosirSamarinda, IndomarcoAdiPrima, ]);
 layerControl.addOverlay(modern, 'Super Market');
 
 
@@ -977,11 +1029,31 @@ const TokoSembakoMurniJaya = L.marker([0.7056423660503065, 117.10948636660731], 
 const WarungJayaMamaMia = L.marker([0.7077742379015171, 117.1241143579352], {icon: WarungSembakoIcon})
 .bindPopup('<b>Warung Jaya Mama Mia</b><br/>Tepian Makmur, Kec. Rantau Pulung, Kabupaten Kutai Timur, Kalimantan Timur 75683<br>082252513680<br><br> <img src="./pedagang/WarungJayaMamaMia.png" style="width:200px"> ');
 
+const WarungSembakoRheyhan = L.marker([1.166438700634623, 117.85874724098976], {icon: WarungSembakoIcon})
+.bindPopup('<b>Warung Sembako Rheyhan</b><br/>PT Gunta Samba, Pondok 2ampe 2, Sempayau, Kec. Sangkulirang, Kabupaten Kutai Timur, Kalimantan Timur 75684<br>082159027101<br><br> <img src="./pedagang/WarungSembakoRheyhan.png" style="width:200px"> ');
+
+const TOKOANI = L.marker([1.1708932113944832, 117.84858314923204], {icon: WarungSembakoIcon})
+.bindPopup('<b>TOKO ANI</b><br/>Sempayau, Sangkulirang, Kabupaten Kutai Timur, Kalimantan Timur<br><br> <img src="./pedagang/TOKOANI.png" style="width:200px"> ');
+
+const TokoAzkaAzkia = L.marker([1.1733202034041321, 117.83954236496305], {icon: WarungSembakoIcon})
+.bindPopup('<b>Toko Azka & Azkia</b><br/>Sempayau, Sangkulirang, Kabupaten Kutai Timur, Kalimantan Timur 75684<br><br> <img src="./pedagang/TokoAzkaAzkia.png" style="width:200px"> ');
+
+const TokoKelontongMamaDevi = L.marker([1.1911605230432822, 117.83435730517054], {icon: WarungSembakoIcon})
+.bindPopup('<b>Toko Kelontong Mama Devi</b><br/>Jl. Rambutan, RT.03/RW.02, Kadungan Jaya, Kec. Kaubun, Kabupaten Kutai Timur, Kalimantan Timur 75619<br>085390668572<br><br> <img src="./pedagang/TokoKelontongMamaDevi.png" style="width:200px"> ');
+
+const AbadiTokoSembakoPerabotElektronik = L.marker([1.1935254967851703, 117.78542618863378], {icon: WarungSembakoIcon})
+.bindPopup('<b>Layar Abadi Toko Sembako, Perabot & Elektronik</b><br/>Jalan Poros No.KM 06, Pengadan Baru, Kec. Kaubun, Kabupaten Kutai Timur, Kalimantan Timur 75619<br>082149389707<br><br> <img src="./pedagang/AbadiTokoSembakoPerabotElektronik1.png" style="width:200px"> <img src="./pedagang/AbadiTokoSembakoPerabotElektronik2.png" style="width:200px"> ');
+
+const TokoTIGAPUTRI = L.marker([1.1889437645545287, 117.79632492846301], {icon: WarungSembakoIcon})
+.bindPopup('<b>Toko TIGA PUTRI</b><br/>Jl. Provinsi No.KM.06, RT.03/RW.01, Pengadan Baru, Kec. Kaubun, Kabupaten Kutai Timur, Kalimantan Timur 76519<br><br> <img src="./pedagang/TokoTIGAPUTRI1.png" style="width:200px"> <img src="./pedagang/TokoTIGAPUTRI2.png" style="width:200px"> ');
 
 
 
 
-const pedagang = L.layerGroup([TokoSEMBAKOMEGABUANA, TokoDd, TokoIsmiJaya, KiosBuahErsyaJaya, UDNekatJaya, PenjualIkanCahayaWajo, TokoTunasJaya, TokoDayaPutra, WarungSayurNaon, TokoSinarWajo11, TokoKomang, TokoOdi, TokoAulia, Wulan, TokoShelaJayaMart, UdingCell, TokoMajeni, TokoTulungAgung, TokoSembakoVinniJaya, TokoETHAN, TokoFajarSari, GlenMart, EramartSwalayanSangatta1, WarungSembakoKembar, TokoSembakoHjHalimah, WarungSembakoIP, TokoBuSumSangkulirang, TokoSembakoDeTin, ALMIRAMINIMARKET, ERAMARTBengalon, TokoSembakoRahmi, ZMartBaiturrahman, TokoPanoramaIndah, TokoMerdeka1, TokoSembakoSayurZikri, TokoSembakoNabila, TokoTOP88, MJMARTMuaraWahau, TokoSembakoAnjani, TokoToro, TokoSembakoCakrawala, TOKOSEMBAKOTABINDALINK, TokoHasna, TokoDewiPdc, TokoToni, UDMEKARJAYA, TokoArtoMoro, NurjayaCell, UmmulCell, TokoAgus, TokoSRCRIFQY, TokoSumberRejeki, TokoHjBadariah, TokoAggi, TokoPakMin, TokoHanizaLongMesangat, TokoMaudy, TokoFatin, TokoZabdan, TOKOSEDERHANA, KAMILATOKOSEMBAKO, TOKOMAIDAJAYA, KIOSWAHYU, ANIZABUAH, TokoTigaDara, TokoFADILJAYASP1, KiosMamaSheza, TOKOLUMAYAN, NadiaMagelangJaya, SuburFruits, KedaiSayurKikiMekarJaya, TokoROSITA, KiosDuaPutri, TokoNayla, TOKOAFNAN, TokoLarisJayaII, TokoLarisJaya, TokoIlma, CVLANGGENGJAYABERKAH, TokoRangga, TokoAlfin, TokoChaka, TokoNurHadi, TokoBagusCell, TokoIQBAL, TokoAWANGJAYARAKA, SRCMajuJaya, TokoSayurMurah, TokoYusakJalanPoros, TokoSalmah, CahayaBelawa, RAQILRARAJAYA, ECHABARATA, TokoAmarCell, TokoFitrah, TOKOALISANADA, TokoPutri, TokoTasya, TokoFajar, AyamPotongDeltaSangkulirang, KiosIkanWistyAndira, KiosSayurAlFarizi, KiosIkanJayaAbadi, AgenTelurBlitarBerkahBersama, TokoDuaPutra, TokoAmelMandiri, YulianaBriLink, TokoRahmaAzzam, TokoSembakoNurAnugrah, TokoBundaDijah, TokoSejahtera, TOKOBERKATABADI, TokoMaria, TokoCahayaKembar, KIOSTIWI, TokoSPGKiloEnamBB, TokoJambolIdan, WarungRaken, TokoEling, SamuelCell, KiosRima, TokoCeria, TOKOLESTARIKURIKUDUNG, SRCNetral, TokoBerkatDoa, TokoAnugrah, TokoAgnesSukotjo, TokoPutriBulan, JayaMakmurGrosirMart, TokoMekarSejahtera, TOKOHSJAYA, DYMARKM110, TokoBiss, TokoDwiLestari, TokoNurAbadi, BandiSayurSangatta, TokoJusmanJalanPoros, TOKOSYAYA, TOKOKhusnul, LESTARIOLSHOP, KEYMART, WarungSembakoMurahBerkah, TokoRoja106, TokoFarahDanFakhira, TOKODYMAR97, TokoSembakoAhmadJaya, TokoIbuSurati, TokoAnjasJaya, TOKOALIFBENGALON, SyifaMandiri, PrimaCitra, DivaMartBengalon, TokoAbil, TokoSiti, TokoDysa, TokoIraJaya, TokoAlgaviBengalon, TokoYuni, WARUNGIBUHASMI, TokoAlamPejeng, AslikahJaya, TokoAnandaFirman, TokoSuryaIndah, TokoMamaNufus, TokoPutriKharisa, MiniMarketBerkah, SEMBAKOAZIZAHRAHMAN, TokoMajuJaya, TokoElenkPengadan, TokoMuliaTokoBiru, WarungSayurMarsyat, TokoKalijaga, AnugerahTobakuKaliorang, TOKORIKY, RaditaJaya, WarungTuguBHJ, TokoMiraJaya, WarungMagelang, TokoSembakoMurniJaya, WarungJayaMamaMia, ]);
+
+
+
+const pedagang = L.layerGroup([TokoSEMBAKOMEGABUANA, TokoDd, TokoIsmiJaya, KiosBuahErsyaJaya, UDNekatJaya, PenjualIkanCahayaWajo, TokoTunasJaya, TokoDayaPutra, WarungSayurNaon, TokoSinarWajo11, TokoKomang, TokoOdi, TokoAulia, Wulan, TokoShelaJayaMart, UdingCell, TokoMajeni, TokoTulungAgung, TokoSembakoVinniJaya, TokoETHAN, TokoFajarSari, GlenMart, EramartSwalayanSangatta1, WarungSembakoKembar, TokoSembakoHjHalimah, WarungSembakoIP, TokoBuSumSangkulirang, TokoSembakoDeTin, ALMIRAMINIMARKET, ERAMARTBengalon, TokoSembakoRahmi, ZMartBaiturrahman, TokoPanoramaIndah, TokoMerdeka1, TokoSembakoSayurZikri, TokoSembakoNabila, TokoTOP88, MJMARTMuaraWahau, TokoSembakoAnjani, TokoToro, TokoSembakoCakrawala, TOKOSEMBAKOTABINDALINK, TokoHasna, TokoDewiPdc, TokoToni, UDMEKARJAYA, TokoArtoMoro, NurjayaCell, UmmulCell, TokoAgus, TokoSRCRIFQY, TokoSumberRejeki, TokoHjBadariah, TokoAggi, TokoPakMin, TokoHanizaLongMesangat, TokoMaudy, TokoFatin, TokoZabdan, TOKOSEDERHANA, KAMILATOKOSEMBAKO, TOKOMAIDAJAYA, KIOSWAHYU, ANIZABUAH, TokoTigaDara, TokoFADILJAYASP1, KiosMamaSheza, TOKOLUMAYAN, NadiaMagelangJaya, SuburFruits, KedaiSayurKikiMekarJaya, TokoROSITA, KiosDuaPutri, TokoNayla, TOKOAFNAN, TokoLarisJayaII, TokoLarisJaya, TokoIlma, CVLANGGENGJAYABERKAH, TokoRangga, TokoAlfin, TokoChaka, TokoNurHadi, TokoBagusCell, TokoIQBAL, TokoAWANGJAYARAKA, SRCMajuJaya, TokoSayurMurah, TokoYusakJalanPoros, TokoSalmah, CahayaBelawa, RAQILRARAJAYA, ECHABARATA, TokoAmarCell, TokoFitrah, TOKOALISANADA, TokoPutri, TokoTasya, TokoFajar, AyamPotongDeltaSangkulirang, KiosIkanWistyAndira, KiosSayurAlFarizi, KiosIkanJayaAbadi, AgenTelurBlitarBerkahBersama, TokoDuaPutra, TokoAmelMandiri, YulianaBriLink, TokoRahmaAzzam, TokoSembakoNurAnugrah, TokoBundaDijah, TokoSejahtera, TOKOBERKATABADI, TokoMaria, TokoCahayaKembar, KIOSTIWI, TokoSPGKiloEnamBB, TokoJambolIdan, WarungRaken, TokoEling, SamuelCell, KiosRima, TokoCeria, TOKOLESTARIKURIKUDUNG, SRCNetral, TokoBerkatDoa, TokoAnugrah, TokoAgnesSukotjo, TokoPutriBulan, JayaMakmurGrosirMart, TokoMekarSejahtera, TOKOHSJAYA, DYMARKM110, TokoBiss, TokoDwiLestari, TokoNurAbadi, BandiSayurSangatta, TokoJusmanJalanPoros, TOKOSYAYA, TOKOKhusnul, LESTARIOLSHOP, KEYMART, WarungSembakoMurahBerkah, TokoRoja106, TokoFarahDanFakhira, TOKODYMAR97, TokoSembakoAhmadJaya, TokoIbuSurati, TokoAnjasJaya, TOKOALIFBENGALON, SyifaMandiri, PrimaCitra, DivaMartBengalon, TokoAbil, TokoSiti, TokoDysa, TokoIraJaya, TokoAlgaviBengalon, TokoYuni, WARUNGIBUHASMI, TokoAlamPejeng, AslikahJaya, TokoAnandaFirman, TokoSuryaIndah, TokoMamaNufus, TokoPutriKharisa, MiniMarketBerkah, SEMBAKOAZIZAHRAHMAN, TokoMajuJaya, TokoElenkPengadan, TokoMuliaTokoBiru, WarungSayurMarsyat, TokoKalijaga, AnugerahTobakuKaliorang, TOKORIKY, RaditaJaya, WarungTuguBHJ, TokoMiraJaya, WarungMagelang, TokoSembakoMurniJaya, WarungJayaMamaMia, WarungSembakoRheyhan, TOKOANI, TokoAzkaAzkia, TokoKelontongMamaDevi, AbadiTokoSembakoPerabotElektronik, TokoTIGAPUTRI, ]);
 layerControl.addOverlay(pedagang, 'Pedagang Sembako');
 
 
